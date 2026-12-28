@@ -1,14 +1,24 @@
-# Linux
+# GitHub-Assignment
 
-This repository belongs to **25tec2csib014-star**. It holds Linux practice notes and scripts.
+- **Name:** RISHABH KUMAR
+- **Roll No:** 25TEC2CSIB014
+- **Class:** B.Tech, 3rd Semester
+- **Assignment:** GitHub Fundamentals and Repository Creation
 
-## Files
+## Objective
+To understand the fundamentals of GitHub and practise repository creation,
+file uploading and basic project management.
 
-- `commands.md`: basic Linux commands
-- `hello.sh`: a simple shell script
+## Files in this repository
+| File | Description |
+|------|-------------|
+| `README.md` | Name and assignment details |
+| `hello.py` | A simple Python greeting program |
+| `calculator.py` | Basic arithmetic functions in Python |
+| `git_commands.txt` | Common Git commands |
 
-## Run the script
-
+## How to run
 ```bash
-bash hello.sh
+python hello.py
+python calculator.py
 ```
